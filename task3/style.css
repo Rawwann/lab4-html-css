@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+    padding: 16px 30px;
+}
+
+.main {
+    background-color: white;
+    /* padding: 16px 30px; */
+    border-radius: 5%;
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(90deg, rgba(66, 87, 110, 1) 30%, rgba(56, 112, 82, 1) 66%, rgba(115, 115, 54, 1) 81%);
+    padding: 24px 30px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: white;
+    margin-bottom: 26px;
+}
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    color: white;
+    font-weight: bold;
+}
+
+.counter,
+.score {
+    background-color: rgb(255, 255, 255, 0.15);
+    padding: 8px 14px;
+    border-radius: 18px;
+}
+
+.timer {
+    background-color: orangered;
+    padding: 8px 14px;
+    border-radius: 18px;
+}
+
+.progress {
+    padding: 12px 30px;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.bar {
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    border: none;
+    border-radius: 20px;
+    padding: 6px 0;
+}
+
+.question {
+    padding: 12px 30px;
+}
+
+.option {
+    display: flex;
+    gap: 12px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 30px;
+    cursor: pointer;
+}
+
+.selected {
+    border-color: green;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 30px;
+}
+
+.submit {
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.next {
+    background-color: transparent;
+    padding: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
